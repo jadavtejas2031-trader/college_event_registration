@@ -1,3 +1,43 @@
-PHP basics:variables, arrays and control flow
-Write small scripts for variables, strings, indexed and associative arrays, if/else, switch, loops and functions.
-Build a marks-to-grade calculator
+Day 2 – PHP Basics
+Topics Covered
+Today I learned the basics of PHP programming, including:
+
+Variables
+Strings
+Indexed Arrays
+Associative Arrays
+If/Else Statements
+Switch Statements
+Loops (for, while, foreach)
+Functions
+Practical Programs
+
+I created small PHP programs to practice:
+
+Declaring and using variables.
+Working with strings.
+Creating and accessing indexed arrays.
+Creating and accessing associative arrays.
+Using if/else conditions.
+Using switch statements.
+Practicing different types of loops.
+Creating and calling functions.
+Mini Project: Marks-to-Grade Calculator
+
+Created a PHP program that takes student marks as input and calculates the grade based on the marks.
+
+Grade Criteria
+Marks	Grade
+90–100	A
+80–89	B
+70–79	C
+60–69	D
+Below 60	F
+Technologies Used
+PHP
+VS Code
+Git & GitHub
+
+I learned how to use PHP variables, arrays, conditional statements, loops, and functions to write basic PHP programs.
+
+Day 2 Task Completed!
