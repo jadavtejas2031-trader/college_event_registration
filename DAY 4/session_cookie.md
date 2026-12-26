@@ -5,3 +5,4 @@ theme.php has a theme color logic
 i used if else condition in change color without using css file for understand NON-IT person
 i give a comment every line where necessary
 you can easy to access the file
+session code is store username when cookie remember the theme
